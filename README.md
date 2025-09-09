@@ -17,7 +17,7 @@ It is made using django framework of python.
 2.Need django installed in system.
   if it is not use *pip install django* to install.
   
-3.Download repository in zip file or clone it using git (git clone https://github.com/LoopForge07/Rental.git)
+3.Download repository in zip file or clone it using git (git clone https://github.com/LoopForge07/Rental-Management-System)
 
 4.Run system on localhost by the running the manage.py python file. (python manage.py runserver)
 
